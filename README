@@ -1,0 +1,118 @@
+Overview
+
+This project is a Java-based stock market trading simulator that models buying and selling stocks over time using historical price data. The simulator tracks a single investor’s portfolio, transaction history, and performance metrics while advancing through daily market data.
+
+The focus of this project is data structures, algorithmic logic, and correctness, including linked list manipulation, recursion, and state management.
+
+Features:
+
+- Loads historical stock price data from CSV files
+
+- Simulates daily stock market progression
+
+- Supports buying and selling stocks with balance validation
+
+- Maintains a portfolio using a linked list of holdings
+
+- Records all buy/sell actions in a transaction history linked list
+
+- Calculates return on investment (ROI) per stock
+
+- Identifies highest and lowest performing holdings
+
+- Handles partial and multi-holding sell operations
+
+--
+Data Structures Used:
+
+- Arrays – store available stock market data
+
+- Singly Linked Lists (LLNode) – manage:
+
+- Portfolio holdings
+
+- Transaction history
+
+- Recursion – used to complete sell operations spanning multiple holdings
+--
+Key Algorithms & Concepts:
+
+- Linked list insertion and removal (including head/middle cases)
+
+- Greedy selection (selling highest-value holdings first)
+
+- Hash-based data lookup (via provided Stock abstractions)
+
+- CSV file parsing and data validation
+
+- Runtime and edge case handling (invalid trades, insufficient balance, empty portfolio)
+--
+How to Run: 
+
+From the root project directory containing src, bin, and lib:
+
+Compile
+javac -d bin -cp lib/cs112.jar src/market/*.java
+
+Run
+
+Windows
+
+java -cp "lib/cs112.jar;bin" market.Driver
+
+
+Mac/Linux
+
+java -cp bin:lib/cs112.jar market.Driver
+
+
+The provided Driver allows interactive testing of buying, selling, advancing days, and viewing analytics.
+--
+
+Project Structure
+stock-market-simulator/
+├── src/
+│   └── market/
+│       ├── StockMarket.java   // core implementation
+│       ├── Driver.java        // provided
+│       ├── Stock.java         // provided
+│       ├── Holding.java       // provided
+│       └── Transaction.java  // provided
+├── lib/
+│   └── cs112.jar
+└── README.md
+--
+Authorship & Academic Context:
+
+This project was completed as part of Rutgers University CS112.
+
+Implemented by me:
+
+All logic in StockMarket.java, including trading operations, portfolio management, and analytics.
+
+Provided by course staff:
+
+Driver, data models, I/O utilities, and test harnesses.
+
+All implementations shown reflect my understanding of the algorithms and data structures used.
+--
+What I Learned:
+
+- Implementing and debugging linked lists in non-trivial scenarios
+
+- Designing stateful simulations with multiple interacting components
+
+- Handling real-world edge cases in trading logic
+
+- Writing clear, maintainable code under interface constraints
+--
+Future Improvements:
+
+- Replace linked lists with balanced trees for faster lookups
+
+- Add persistence for saving/loading portfolio state
+
+- Implement transaction fees and market constraints
+
+- Add automated unit test coverage
+--
