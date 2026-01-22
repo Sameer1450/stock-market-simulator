@@ -16,7 +16,6 @@ import edu.rutgers.cs112.Comparable112;
  * Course: CS 112 – Rutgers University 
  * Term: Fall 2025
  */
- */
 public class Holding extends Comparable112<Holding> {
     
     private int id;
@@ -96,3 +95,4 @@ public class Holding extends Comparable112<Holding> {
     }
 
 }
+
